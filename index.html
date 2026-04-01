@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerHub | Job Portal & Preparation</title>
+    <meta name="description"
+        content="All-in-one platform for your job search and interview preparation. DSA sheets, Company insights, and latest job opportunities.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">VATSAL DESING</div>
+        <div class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#jobs">Job Portal</a>
+            <a href="#prep">Prep Hub</a>
+            <a href="#companies">Company Prep</a>
+            <a href="#dsa">DSA Sheet</a>
+        </div>
+        <div style="display: flex; gap: 1rem; align-items: center;">
+            <button id="theme-toggle" class="btn btn-outline"
+                style="padding: 0.5rem; border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem;">🌓</button>
+            <button class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Get Started</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="home" class="hero visible">
+            <h1> Vatsal Desing <br><span style="color: var(--primary);">Graphice Desing</span></h1>
+            <p>All Pring </p>
+            <div class="cta-group">
+                <button class="btn btn-primary">Find Your Next Job</button>
+                <button class="btn btn-outline">Start Prep Journey</button>
+            </div>
+        </section>
+
+        <!-- Job Portal Section -->
+        <section id="jobs" class="job-portal hidden">
+            <header>
+                <div class="section-head">
+                    <h2>Latest Opportunities</h2>
+                    <p>Curated tech roles from top companies worldwide.</p>
+                </div>
+                <div class="search-bar" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <input type="text" placeholder="Search roles..."
+                        style="padding: 0.8rem 1.5rem; border-radius: 10px; border: 1px solid var(--glass-border); background: var(--card-bg); color: white; min-width: 300px;">
+                    <button class="btn btn-primary" style="padding: 0 1.5rem;">Search</button>
+                </div>
+            </header>
+            <div class="grid job-grid">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- Preparation Hub Section -->
+        <section id="prep" class="prep-hub hidden">
+            <div class="section-head">
+                <h2>Preparation Hub</h2>
+                <p>Comprehensive notes and practice modules for every round of interviews.</p>
+            </div>
+            <div class="grid prep-container">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- Company Prep Section -->
+        <section id="companies" class="company-prep hidden">
+            <div class="section-head">
+                <h2>Company Guide</h2>
+                <p>Unlock the secrets of big tech hiring processes.</p>
+            </div>
+            <div class="grid company-grid">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- DSA Sheet Section -->
+        <section id="dsa" class="dsa-sheet-section hidden">
+            <div class="section-head">
+                <h2>The Ultimate DSA Sheet</h2>
+                <p>Master top coding problems categorized by concepts.</p>
+            </div>
+            <div class="dsa-sheet">
+                <table class="dsa-table">
+                    <thead>
+                        <tr>
+                            <th>Topic</th>
+                            <th>Target Problems</th>
+                            <th>Difficulty</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer
+        style="border-top: 1px solid var(--glass-border); padding: 4rem 5% 2rem; margin-top: 5rem; text-align: center;">
+        <div class="logo" style="margin-bottom: 2rem;">VATSAL DESING</div>
+        <div style="display: flex; gap: 2rem; justify-content: center; margin-bottom: 2rem;">
+            <a href="#" style="color: var(--text-secondary); text-decoration: none;">GitHub</a>
+            <a href="#" style="color: var(--text-secondary); text-decoration: none;">LinkedIn</a>
+            <a href="#" style="color: var(--text-secondary); text-decoration: none;">Twitter</a>
+        </div>
+        <p style="color: var(--text-secondary); font-size: 0.9rem;">© 2026 CareerHub Prep Platform. Built for
+            Excellence.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
